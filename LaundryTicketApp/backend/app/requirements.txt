@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+passlib[bcrypt]
+python-jose
+python-multipart
+boto3
+pandas
+openpyxl
+email-validator
+requests
+python-dotenv
+ 

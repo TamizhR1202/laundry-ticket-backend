@@ -1,0 +1,1 @@
+upi://pay?pa=<payee_upi>&pn=<payee_name>&am=<amount>&tn=<note>&cu=INR
